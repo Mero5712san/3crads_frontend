@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import io from 'socket.io-client';
 import confetti from 'canvas-confetti';
 
-const socket = io('http://localhost:3001');
+const socket = io('http://10.10.67.149:3001');
 
 const PlayingCard = ({ card, onClick, isSelected, isRed, label, disabled }) => (
     <div className="flex flex-col items-center gap-2">
